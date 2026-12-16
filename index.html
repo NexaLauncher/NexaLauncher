@@ -4,113 +4,269 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>NexaLauncher | Official</title>
-<meta name="description" content="Official NexaLauncher Android download.">
+
+<title>NexaLauncher | Official Website</title>
+<meta name="description" content="Download NexaLauncher for Android. Official NexaLauncher website.">
+
 <style>
-*{margin:0;padding:0;box-sizing:border-box}
-body{
- background:#050705;color:white;
- font-family:Arial,sans-serif;
- min-height:100vh;
- overflow-x:hidden;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
-header{
- height:85px;display:flex;align-items:center;
- justify-content:space-between;padding:0 8%;
- border-bottom:1px solid #18251b;
+
+body {
+    background: #050705;
+    color: white;
+    font-family: Arial, sans-serif;
+    min-height: 100vh;
 }
-.brand{display:flex;align-items:center;gap:12px;font-size:21px;font-weight:bold}
-.logo{
- width:45px;height:45px;background:#000;
- display:grid;place-items:center;
- border:1px solid #253b2b;border-radius:12px;
- color:#39ff70;font-size:34px;font-weight:900;
+
+header {
+    height: 85px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 0 8%;
+    border-bottom: 1px solid #18251b;
+    background: #050705;
 }
-nav{color:#a5b2a8;font-size:14px}
-main{
- min-height:75vh;display:flex;align-items:center;
- justify-content:center;text-align:center;padding:70px 20px;
+
+.brand {
+    display: flex;
+    align-items: center;
+    gap: 13px;
+    font-size: 21px;
+    font-weight: bold;
 }
-.content{max-width:720px}
-.tag{
- display:inline-block;color:#39ff70;
- border:1px solid #245c35;border-radius:30px;
- padding:9px 18px;font-size:12px;letter-spacing:2px;
- margin-bottom:30px;
+
+.logo {
+    width: 48px;
+    height: 48px;
+    background: #000;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #39ff70;
+    font-size: 40px;
+    font-weight: 1000;
 }
-.biglogo{
- font-size:115px;font-weight:1000;color:#39ff70;
- line-height:1;text-shadow:0 0 35px #39ff7040;
+
+nav {
+    color: #39ff70;
+    font-size: 12px;
+    letter-spacing: 2px;
 }
-h1{font-size:48px;margin:15px 0}
-h1 span{color:#39ff70}
-.subtitle{color:#89958d;font-size:16px;line-height:1.8}
-.download{
- display:inline-flex;align-items:center;gap:12px;
- margin-top:35px;padding:19px 42px;
- background:#39ff70;color:#001a08;
- text-decoration:none;font-weight:bold;
- border-radius:10px;font-size:15px;
- transition:.25s;
+
+main {
+    min-height: 85vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 60px 20px;
 }
-.download:hover{transform:translateY(-4px);box-shadow:0 0 35px #39ff7060}
-.info{margin-top:22px;color:#758078;font-size:12px}
-.cards{
- display:flex;justify-content:center;gap:15px;
- flex-wrap:wrap;margin-top:55px;
+
+.content {
+    max-width: 750px;
+    width: 100%;
 }
-.card{
- background:#0b100d;border:1px solid #1b2b20;
- padding:20px 25px;border-radius:12px;
- color:#b5c2b9;font-size:13px;
+
+.tag {
+    display: inline-block;
+    color: #39ff70;
+    border: 1px solid #245c35;
+    border-radius: 30px;
+    padding: 10px 20px;
+    font-size: 11px;
+    letter-spacing: 2px;
+    margin-bottom: 35px;
 }
-.card strong{display:block;color:#39ff70;margin-bottom:8px}
-footer{
- border-top:1px solid #18251b;padding:25px;
- text-align:center;color:#68736b;font-size:12px;
+
+.biglogo {
+    font-size: 145px;
+    font-weight: 1000;
+    color: #39ff70;
+    line-height: 1;
+    text-shadow: 0 0 25px #39ff7050;
+    animation: glow 3s infinite alternate;
 }
-@media(max-width:600px){
- h1{font-size:34px}
- .biglogo{font-size:90px}
- header{padding:0 5%}
+
+@keyframes glow {
+    from {
+        text-shadow: 0 0 15px #39ff7040;
+    }
+    to {
+        text-shadow: 0 0 45px #39ff7090;
+    }
+}
+
+h1 {
+    font-size: 48px;
+    margin: 18px 0;
+    letter-spacing: -2px;
+}
+
+h1 span {
+    color: #39ff70;
+}
+
+.subtitle {
+    color: #89958d;
+    font-size: 16px;
+    line-height: 1.8;
+}
+
+.download {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 38px;
+    padding: 20px 45px;
+    background: #39ff70;
+    color: #001a08;
+    text-decoration: none;
+    font-weight: bold;
+    border-radius: 10px;
+    font-size: 15px;
+    transition: .3s;
+}
+
+.download:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 0 35px #39ff7060;
+    background: #6aff91;
+}
+
+.info {
+    margin-top: 20px;
+    color: #758078;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+.cards {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 60px;
+}
+
+.card {
+    background: #0b100d;
+    border: 1px solid #1b2b20;
+    padding: 22px 27px;
+    border-radius: 12px;
+    color: #b5c2b9;
+    font-size: 13px;
+    min-width: 150px;
+}
+
+.card strong {
+    display: block;
+    color: #39ff70;
+    margin-bottom: 9px;
+}
+
+footer {
+    border-top: 1px solid #18251b;
+    padding: 25px;
+    text-align: center;
+    color: #68736b;
+    font-size: 12px;
+}
+
+@media(max-width:600px) {
+    h1 {
+        font-size: 35px;
+    }
+
+    .biglogo {
+        font-size: 110px;
+    }
+
+    header {
+        padding: 0 5%;
+    }
+
+    nav {
+        font-size: 9px;
+    }
 }
 </style>
 </head>
+
 <body>
+
 <header>
- <div class="brand">
-  <div class="logo">N</div>
-  NexaLauncher
- </div>
- <nav>OFFICIAL WEBSITE</nav>
+    <div class="brand">
+        <div class="logo">N</div>
+        NexaLauncher
+    </div>
+
+    <nav>OFFICIAL WEBSITE</nav>
 </header>
 
 <main>
- <div class="content">
-  <div class="tag">✦ OFFICIAL ANDROID APPLICATION</div>
-  <div class="biglogo">N</div>
-  <h1>Nexa<span>Launcher</span></h1>
-  <p class="subtitle">
-   Discover a new experience.<br>
-   Download NexaLauncher for Android.
-  </p>
+    <div class="content">
 
-  <a class="download" href="#" id="download">
-   ↓ &nbsp; DOWNLOAD APK
-  </a>
+        <div class="tag">
+            ✦ OFFICIAL ANDROID APPLICATION
+        </div>
 
-  <p class="info">ANDROID • APK INSTALLER</p>
+        <div class="biglogo">N</div>
 
-  <div class="cards">
-   <div class="card"><strong>ANDROID</strong>Mobile application</div>
-   <div class="card"><strong>OFFICIAL</strong>NexaLauncher release</div>
-   <div class="card"><strong>FREE</strong>Free download</div>
-  </div>
- </div>
+        <h1>
+            Nexa<span>Launcher</span>
+        </h1>
+
+        <p class="subtitle">
+            Discover a new experience.<br>
+            Download NexaLauncher for Android.
+        </p>
+
+        <!-- WSTAW LINK DO SWOJEGO APK PONIŻEJ -->
+
+        <a
+            class="download"
+            href="https://github.com/NexaLauncher/NexaLauncher/releases/download/v1.0.0/nexa-debug.apk"
+            id="download"
+            download
+        >
+            ↓ DOWNLOAD APK
+        </a>
+
+        <p class="info">
+            ANDROID • APK INSTALLER
+        </p>
+
+        <div class="cards">
+
+            <div class="card">
+                <strong>ANDROID</strong>
+                Mobile application
+            </div>
+
+            <div class="card">
+                <strong>OFFICIAL</strong>
+                NexaLauncher release
+            </div>
+
+            <div class="card">
+                <strong>FREE</strong>
+                Free download
+            </div>
+
+        </div>
+
+    </div>
 </main>
 
 <footer>
- © 2026 NexaLauncher. All rights reserved.
+    © 2026 NexaLauncher. All rights reserved.
 </footer>
+
 </body>
 </html>
